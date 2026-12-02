@@ -1,5 +1,5 @@
 # Project-Pemweb-Kelompok-5
-Projek mata kuliah Algoritma dan Pemrograman yang dikerjakan oleh kelompok D Statistika B 25
+Projek mata kuliah Pemrograman Web yang dikerjakan oleh kelompok 5
 
 Kelompok 5
 1. Julius Raymond.Phd (K1D025032)
