@@ -22,6 +22,7 @@ KODE = dict(p.split(":") for p in (
 @st.cache_data(show_spinner=False)
 def muat_data() -> pd.DataFrame:
     df = pd.read_csv(Path(__file__).parent / "superstore.csv", encoding="latin-1")
+    df.columns = df.columns.str.strip().str.replace(" ", "_").str.replace("-", "_")
     for k in ("Order_Date", "Ship_Date"):
         df[k] = pd.to_datetime(df[k], dayfirst=True, errors="coerce")
     df = df.dropna(subset=["Order_Date", "Ship_Date"]).drop_duplicates()
